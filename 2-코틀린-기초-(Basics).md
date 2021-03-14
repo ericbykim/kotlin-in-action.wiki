@@ -1,1 +1,1 @@
-* [2.1 함수와 변수(Functions and Variables)](https://github.com/ericbykim/kotlin-in-action/wiki/2.1-%ED%95%A8%EC%88%98%EC%99%80-%EB%B3%80%EC%88%98)
+* [2.1 함수와 변수 (Functions and Variables)](https://github.com/ericbykim/kotlin-in-action/wiki/2.1-%ED%95%A8%EC%88%98%EC%99%80-%EB%B3%80%EC%88%98)
