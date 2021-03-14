@@ -1,1 +1,1 @@
-Eric Kim
+Summarized by Eric Kim
